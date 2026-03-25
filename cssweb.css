@@ -1,0 +1,145 @@
+/* design body*/
+body{
+    background-color: cyan;
+    width: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* design header*/
+header{
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+position: sticky;
+top: 0;
+}
+
+section{
+    background-color: white;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+text-align: center;
+padding: 15px;
+margin-top: 10px;
+}
+/* design page contents*/
+nav ul{
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    background-color: #333;
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin:12px 17px;
+}
+nav ul li a {
+text-decoration: none;
+color: aliceblue;
+}
+
+nav ul li a:hover {
+color: cyan;
+}
+
+h2{
+border-bottom: 4px solid cyan;
+padding-bottom: 7px;
+}
+
+h3{
+margin-top: 0;
+}
+
+a {
+color: #0066cc;
+font-weight: bold;
+}
+
+a:hover {
+text-decoration: underline;
+}
+
+header h1{
+margin: 0;
+}
+#projects {
+display: flex;
+gap: 22px;
+flex-wrap: wrap;
+
+}
+.project{
+background-color:#f9f9f9;
+padding: 17px;
+margin: 17px 0;
+border-radius: 8px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+flex: 1;
+}
+form {
+margin-top: 15px;
+}
+
+input, textarea {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+margin-bottom: 10px;
+border-radius: 5px;
+border: 1px solid #ccc;
+}
+
+button {
+background-color: cyan;
+border: none;
+padding: 12px 20px;
+border-radius: 5px;
+font-size: 16px;
+cursor: pointer;
+font-weight: bold;
+}
+
+button:hover{
+    background-color: #00bbbb;
+}
+@media (max-width:576px) {
+
+nav ul li {
+display: block;
+margin: 12px 0;
+}
+}
+
+@media (max-width:768px){
+body {
+max-width: 90%;
+}
+}
+@media (max-width:992px){
+    #projects{
+        flex-direction: column;
+    }
+    .project{
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
